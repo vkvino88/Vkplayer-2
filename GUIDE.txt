@@ -1,0 +1,13 @@
+VK Player - GitHub upload guide
+
+1. github.com > + > New repository. Name: vk-player-apk. Choose PRIVATE. Create.
+2. Extract this zip on your phone/PC.
+3. In the repo: "uploading an existing file" > select ALL files EXCEPT build-apk.yml and GUIDE.txt > Commit changes.
+4. Add file > Create new file. In the name box type exactly:
+      .github/workflows/build-apk.yml
+   Open build-apk.yml, copy everything, paste, Commit changes.
+5. Actions tab > "Build VK Player APK". Wait for the green tick (several minutes).
+6. Open that run > Artifacts > VK-Player-APK > download, extract, install VK-Player.apk.
+   (Allow "Install unknown apps" if Android asks.)
+
+First time only: uninstall the old VK Player before installing (different signing key).
